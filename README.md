@@ -16,7 +16,7 @@ It comes with four wallpapers, one for each season.
 ## The mountains follow the year
 
 With the [Seasons plugin](https://github.com/alessandroros/omarchy-seasons-plugin) the theme uses all
-44 photos: snow in winter, meadows in spring, bare rock in summer, golden larches in autumn, and a
+51 photos: snow in winter, meadows in spring, bare rock in summer, golden larches in autumn, and a
 different mountain every morning.
 
 ```bash
@@ -27,6 +27,6 @@ omarchy plugin enable enrosadira.seasons --section right
 ## Licenses
 
 The palette and text are under the MIT license. The photos belong to their authors and keep their
-own licenses (Unsplash License or CC BY-SA 4.0): see [CREDITS.md](CREDITS.md).
+own licenses (Unsplash License, CC BY-SA 4.0 or CC BY 3.0): see [CREDITS.md](CREDITS.md).
 
 Made with Claude Code.

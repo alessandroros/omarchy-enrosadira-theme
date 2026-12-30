@@ -64,6 +64,10 @@
       "en": "Baita Segantini and the Pale",
       "it": "Baita Segantini e le Pale"
     },
+    "winter/13-lago-di-braies-neve.jpg": {
+      "en": "Lago di Braies in the snow",
+      "it": "Lago di Braies innevato"
+    },
     "spring/01-sassolungo-alpe-di-siusi.jpg": {
       "en": "Sassolungo from Alpe di Siusi",
       "it": "Sassolungo dall'Alpe di Siusi"
@@ -98,6 +102,7 @@
       "en": "Cadini di Misurina, last snow",
       "it": "Cadini di Misurina, ultima neve"
     },
+    "spring/11-lago-di-braies.jpg": "Lago di Braies",
     "summer/01-passo-gardena.jpg": {
       "en": "Sassolungo from Passo Gardena",
       "it": "Sassolungo dal Passo Gardena"
@@ -121,6 +126,22 @@
     "summer/09-valle-ombretta.jpg": {
       "en": "Marmolada from Valle Ombretta",
       "it": "Marmolada dalla Valle Ombretta"
+    },
+    "summer/10-cortina-mattino.jpg": {
+      "en": "Cortina d'Ampezzo, morning light",
+      "it": "Cortina d'Ampezzo al mattino"
+    },
+    "summer/11-tofane-travenanzes.jpg": {
+      "en": "Tofane and Val Travenanzes",
+      "it": "Tofane e Val Travenanzes"
+    },
+    "summer/12-cinque-torri-tofana.jpg": {
+      "en": "Cinque Torri and Tofana di Rozes",
+      "it": "Cinque Torri e Tofana di Rozes"
+    },
+    "summer/13-ponte-ferrata-dibona.jpg": {
+      "en": "Via ferrata Ivano Dibona, the bridge",
+      "it": "Ferrata Ivano Dibona, il ponte"
     },
     "autumn/01-pelmo.jpg": "Monte Pelmo",
     "autumn/02-marmolada.jpg": {
@@ -158,6 +179,10 @@
       "en": "Sassolungo, huts on Alpe di Siusi",
       "it": "Sassolungo, baite all'Alpe di Siusi"
     },
-    "autumn/13-santa-maddalena-val-di-funes.jpg": "Santa Maddalena, Val di Funes"
+    "autumn/13-santa-maddalena-val-di-funes.jpg": "Santa Maddalena, Val di Funes",
+    "autumn/14-cristallo-alba.jpg": {
+      "en": "Monte Cristallo at dawn",
+      "it": "Monte Cristallo all'alba"
+    }
   }
 }

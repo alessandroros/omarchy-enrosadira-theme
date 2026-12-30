@@ -14,6 +14,7 @@
 - `10-bosco-innevato.jpg`, Val Venegia in the snow: Cristina Gottardi, https://unsplash.com/photos/Tr55sj841Fg
 - `11-tre-cime-rifugio-locatelli.jpg`, Tre Cime and Rifugio Locatelli: Daniel Seßler, https://unsplash.com/photos/IMXhx6qhvf0
 - `12-baita-segantini.jpg`, Baita Segantini and the Pale: Cristina Gottardi, https://unsplash.com/photos/hrmV3dVTv5Q
+- `13-lago-di-braies-neve.jpg`, Lago di Braies in the snow: Maksym Ivashchenko, https://unsplash.com/photos/roKIwcialYo
 
 ## Spring
 
@@ -27,6 +28,7 @@
 - `08-passo-giau-rododendri.jpg`, Ra Gusela, Passo Giau in bloom: Wojciech Wyszkowski, https://unsplash.com/photos/8kw0hlgO-wo
 - `09-san-giovanni-in-ranui.jpg`, San Giovanni in Ranui and Odle: Robert Hrovat, https://unsplash.com/photos/mQ2Qe-cNGwk
 - `10-cadini-neve-nei-canaloni.jpg`, Cadini di Misurina, last snow: Julien Riedel, https://unsplash.com/photos/M2uHhqMiyQo
+- `11-lago-di-braies.jpg`, Lago di Braies: Samuele Errico Piccarini, https://unsplash.com/photos/JEBqFu2AOOA
 
 ## Summer
 
@@ -39,6 +41,10 @@
 - `07-catinaccio.jpg`, Catinaccio, Croda di Re Laurino: Anna Marchenkova, "Croda Di Re Laurino e Torri del Vajolet", Wikimedia Commons, CC BY-SA 4.0 (cropped)
 - `08-passo-giau.jpg`, Ra Gusela from Passo Giau: Edoardo Bortoli, https://unsplash.com/photos/8EroC97_AVA
 - `09-valle-ombretta.jpg`, Marmolada from Valle Ombretta: Markovald, "La valle Ombretta e la Sud della Marmolada", Wikimedia Commons, CC BY-SA 4.0 (cropped)
+- `10-cortina-mattino.jpg`, Cortina d'Ampezzo, morning light: Lex Brogan, https://unsplash.com/photos/d-dg7l3ZB8w
+- `11-tofane-travenanzes.jpg`, Tofane and Val Travenanzes: Mauro Cattelani, https://unsplash.com/photos/w4pvU0axxcE
+- `12-cinque-torri-tofana.jpg`, Cinque Torri and Tofana di Rozes: Mattew Gave, https://unsplash.com/photos/Th3NVUznWOw
+- `13-ponte-ferrata-dibona.jpg`, Via ferrata Ivano Dibona, the bridge: Pavel Špindler, "Via ferrata Ivano Dibona - panoramio (2)", Wikimedia Commons, CC BY 3.0 (cropped)
 
 ## Autumn
 
@@ -55,7 +61,9 @@
 - `11-valle-dei-larici.jpg`, Larches at Passo Falzarego: Powrock Mountain Guides, https://unsplash.com/photos/pl4WXe5Bx3Y
 - `12-sassolungo-baite-alpe-di-siusi.jpg`, Sassolungo, huts on Alpe di Siusi: Joao Branco, https://unsplash.com/photos/6ZRShclcvUM
 - `13-santa-maddalena-val-di-funes.jpg`, Santa Maddalena, Val di Funes: QQ Z, https://unsplash.com/photos/rswArjgSmYI
+- `14-cristallo-alba.jpg`, Monte Cristallo at dawn: Hendrik Kespohl, https://unsplash.com/photos/1YQDhLtB9yU
 
 Photos from Unsplash are under the [Unsplash License](https://unsplash.com/license). Photos marked
-CC BY-SA 4.0 stay under [that license](https://creativecommons.org/licenses/by-sa/4.0/); they were
-cropped and resized to 16:9. The four images in `backgrounds` are copies of the first photo of each season.
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) or
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) stay under those licenses; they were cropped
+and resized to 16:9. The four images in `backgrounds` are copies of the first photo of each season.
