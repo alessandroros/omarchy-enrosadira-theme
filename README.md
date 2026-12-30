@@ -21,7 +21,7 @@ different mountain every morning.
 
 ```bash
 omarchy plugin add https://github.com/alessandroros/omarchy-seasons-plugin
-omarchy plugin enable alessandroros.seasons --section right
+omarchy plugin enable enrosadira.seasons --section right
 ```
 
 ## Licenses
