@@ -11,8 +11,9 @@
 - `07-pelmo.jpg`, Monte Pelmo from Alleghe: Gian Pietro Dragoni, https://unsplash.com/photos/AQ1nag0wh8A
 - `08-passo-gardena.jpg`, Sassolungo from Passo Gardena: Johnny Africa, https://unsplash.com/photos/ouxw7zqdhQY
 - `09-torri-val-di-fassa.jpg`, Sassolungo from Val di Fassa: Lorenzo Spoleti, https://unsplash.com/photos/1_VLoxM4Ves
-- `10-bosco-innevato.jpg`, Snowy forest: Cristina Gottardi, https://unsplash.com/photos/Tr55sj841Fg
+- `10-bosco-innevato.jpg`, Val Venegia in the snow: Cristina Gottardi, https://unsplash.com/photos/Tr55sj841Fg
 - `11-tre-cime-rifugio-locatelli.jpg`, Tre Cime and Rifugio Locatelli: Daniel Seßler, https://unsplash.com/photos/IMXhx6qhvf0
+- `12-baita-segantini.jpg`, Baita Segantini and the Pale: Cristina Gottardi, https://unsplash.com/photos/hrmV3dVTv5Q
 
 ## Spring
 
@@ -49,9 +50,11 @@
 - `06-marmarole.jpg`, Marmarole and Antelao: Ximonic (Simo Räsänen), "Bastioni, Antelao and others from the mountainside of Monte Popena", Wikimedia Commons, CC BY-SA 4.0 (cropped)
 - `07-sorapis.jpg`, Sorapis group: Luca Bravo, https://unsplash.com/photos/ii5JY_46xH0
 - `08-torri-del-vajolet.jpg`, Catinaccio, Torri del Vajolet: Chris Henry, https://unsplash.com/photos/Rm_E7-qA0jg
-- `09-larici-dorati.jpg`, Golden larches: Federica Galli, https://unsplash.com/photos/pF1ug8ysTtY
+- `09-larici-dorati.jpg`, Golden larches, Sorapis: Federica Galli, https://unsplash.com/photos/pF1ug8ysTtY
 - `10-san-giovanni-in-ranui.jpg`, San Giovanni in Ranui, first snow: Mattia Marinangeli, https://unsplash.com/photos/lX6AsBz84yg
-- `11-valle-dei-larici.jpg`, Valley of larches: Powrock Mountain Guides, https://unsplash.com/photos/pl4WXe5Bx3Y
+- `11-valle-dei-larici.jpg`, Larches at Passo Falzarego: Powrock Mountain Guides, https://unsplash.com/photos/pl4WXe5Bx3Y
+- `12-sassolungo-baite-alpe-di-siusi.jpg`, Sassolungo, huts on Alpe di Siusi: Joao Branco, https://unsplash.com/photos/6ZRShclcvUM
+- `13-santa-maddalena-val-di-funes.jpg`, Santa Maddalena, Val di Funes: QQ Z, https://unsplash.com/photos/rswArjgSmYI
 
 Photos from Unsplash are under the [Unsplash License](https://unsplash.com/license). Photos marked
 CC BY-SA 4.0 stay under [that license](https://creativecommons.org/licenses/by-sa/4.0/); they were

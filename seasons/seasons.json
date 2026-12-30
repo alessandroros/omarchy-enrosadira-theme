@@ -53,12 +53,16 @@
       "it": "Sassolungo dalla Val di Fassa"
     },
     "winter/10-bosco-innevato.jpg": {
-      "en": "Snowy forest",
-      "it": "Bosco innevato"
+      "en": "Val Venegia in the snow",
+      "it": "Val Venegia innevata"
     },
     "winter/11-tre-cime-rifugio-locatelli.jpg": {
       "en": "Tre Cime and Rifugio Locatelli",
       "it": "Tre Cime e Rifugio Locatelli"
+    },
+    "winter/12-baita-segantini.jpg": {
+      "en": "Baita Segantini and the Pale",
+      "it": "Baita Segantini e le Pale"
     },
     "spring/01-sassolungo-alpe-di-siusi.jpg": {
       "en": "Sassolungo from Alpe di Siusi",
@@ -139,16 +143,21 @@
     },
     "autumn/08-torri-del-vajolet.jpg": "Catinaccio, Torri del Vajolet",
     "autumn/09-larici-dorati.jpg": {
-      "en": "Golden larches",
-      "it": "Larici dorati"
+      "en": "Golden larches, Sorapis",
+      "it": "Larici dorati, Sorapis"
     },
     "autumn/10-san-giovanni-in-ranui.jpg": {
       "en": "San Giovanni in Ranui, first snow",
       "it": "San Giovanni in Ranui, prima neve"
     },
     "autumn/11-valle-dei-larici.jpg": {
-      "en": "Valley of larches",
-      "it": "Valle dei larici"
-    }
+      "en": "Larches at Passo Falzarego",
+      "it": "Larici al Passo Falzarego"
+    },
+    "autumn/12-sassolungo-baite-alpe-di-siusi.jpg": {
+      "en": "Sassolungo, huts on Alpe di Siusi",
+      "it": "Sassolungo, baite all'Alpe di Siusi"
+    },
+    "autumn/13-santa-maddalena-val-di-funes.jpg": "Santa Maddalena, Val di Funes"
   }
 }
