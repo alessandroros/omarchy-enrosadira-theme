@@ -1,0 +1,62 @@
+{
+  "months": {
+    "winter": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "spring": [
+      4,
+      5,
+      6
+    ],
+    "summer": [
+      7,
+      8,
+      9
+    ],
+    "autumn": [
+      10,
+      11
+    ]
+  },
+  "titles": {
+    "winter/01-tre-cime.jpg": "Tre Cime di Lavaredo",
+    "winter/02-pale-val-venegia.jpg": "Pale di San Martino, Val Venegia",
+    "winter/03-brenta-torri.jpg": "Brenta, le torri",
+    "winter/04-passo-giau.jpg": "Passo Giau",
+    "winter/05-brenta-raggio.jpg": "Brenta, il raggio",
+    "winter/06-odle-malga-zannes.jpg": "Odle dalla Malga Zannes",
+    "winter/07-pelmo.jpg": "Pelmo",
+    "winter/08-passo-gardena.jpg": "Passo Gardena al tramonto",
+    "winter/09-torri-val-di-fassa.jpg": "Torri in Val di Fassa",
+    "spring/01-sassolungo-alpe-di-siusi.jpg": "Sassolungo dall'Alpe di Siusi",
+    "spring/02-pelmo-al-pascolo.jpg": "Pelmo al pascolo",
+    "spring/03-sassolungo-in-fiore.jpg": "Sassolungo in fiore",
+    "spring/04-odle-prato-giallo.jpg": "Odle, prato giallo",
+    "spring/05-passo-gardena-laghetto.jpg": "Passo Gardena, il laghetto",
+    "spring/06-lago-di-dobbiaco.jpg": "Lago di Dobbiaco",
+    "spring/07-odle-val-di-funes.jpg": "Odle, Val di Funes",
+    "spring/08-passo-giau-rododendri.jpg": "Passo Giau, rododendri",
+    "spring/09-san-giovanni-in-ranui.jpg": "San Giovanni in Ranui",
+    "spring/10-cadini-neve-nei-canaloni.jpg": "Cadini, neve nei canaloni",
+    "summer/01-passo-gardena.jpg": "Passo Gardena",
+    "summer/02-marmolada-parete-sud.jpg": "Marmolada, parete sud",
+    "summer/03-cadini-di-misurina-alba.jpg": "Cadini di Misurina all'alba",
+    "summer/04-cima-ombretta-orientale.jpg": "Cima Ombretta Orientale",
+    "summer/05-antelao.jpg": "Antelao",
+    "summer/06-tre-cime.jpg": "Tre Cime",
+    "summer/07-catinaccio.jpg": "Catinaccio",
+    "summer/08-passo-giau.jpg": "Passo Giau",
+    "summer/09-valle-ombretta.jpg": "Valle Ombretta",
+    "autumn/01-pelmo.jpg": "Pelmo",
+    "autumn/02-marmolada.jpg": "Marmolada",
+    "autumn/03-tofana-di-rozes.jpg": "Tofana di Rozes",
+    "autumn/04-tre-cime-lago-antorno.jpg": "Tre Cime dal Lago d'Antorno",
+    "autumn/05-civetta.jpg": "Civetta",
+    "autumn/06-marmarole.jpg": "Marmarole",
+    "autumn/07-sorapis.jpg": "Sorapis",
+    "autumn/08-torri-del-vajolet.jpg": "Torri del Vajolet"
+  }
+}

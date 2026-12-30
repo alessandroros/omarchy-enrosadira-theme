@@ -1,0 +1,32 @@
+# Enrosadira: the Dolomites at sunset. Pink rock, violet sky, larches, meadows and lakes.
+mode = "dark"
+
+accent = "#ff8f6b"
+selection = "#4a3560"
+muted = "#6f5f8c"
+
+background = "#1c1528"
+dark_background = "#150f1f"
+darker_background = "#0f0a17"
+lighter_background = "#2a2039"
+
+foreground = "#f3e3e1"
+dark_foreground = "#a897b8"
+light_foreground = "#f8ebe7"
+bright_foreground = "#fff6f1"
+
+red = "#ff7a78"
+yellow = "#ffc66b"
+orange = "#ff9d57"
+green = "#9fce74"
+cyan = "#5fd0c8"
+blue = "#84aef5"
+magenta = "#d596ee"
+brown = "#b98263"
+
+bright_red = "#ff9a94"
+bright_yellow = "#ffd98f"
+bright_green = "#b9e38f"
+bright_cyan = "#8ae5dc"
+bright_blue = "#a8c6ff"
+bright_magenta = "#e6b5f8"
