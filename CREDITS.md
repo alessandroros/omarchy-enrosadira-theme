@@ -41,7 +41,6 @@
 - `07-catinaccio.jpg`, Catinaccio, Croda di Re Laurino: Anna Marchenkova, "Croda Di Re Laurino e Torri del Vajolet", Wikimedia Commons, CC BY-SA 4.0 (cropped)
 - `08-passo-giau.jpg`, Ra Gusela from Passo Giau: Edoardo Bortoli, https://unsplash.com/photos/8EroC97_AVA
 - `09-valle-ombretta.jpg`, Marmolada from Valle Ombretta: Markovald, "La valle Ombretta e la Sud della Marmolada", Wikimedia Commons, CC BY-SA 4.0 (cropped)
-- `10-cortina-mattino.jpg`, Cortina d'Ampezzo, morning light: Lex Brogan, https://unsplash.com/photos/d-dg7l3ZB8w
 - `11-tofane-travenanzes.jpg`, Tofane and Val Travenanzes: Mauro Cattelani, https://unsplash.com/photos/w4pvU0axxcE
 - `12-cinque-torri-tofana.jpg`, Cinque Torri and Tofana di Rozes: Mattew Gave, https://unsplash.com/photos/Th3NVUznWOw
 - `13-ponte-ferrata-dibona.jpg`, Via ferrata Ivano Dibona, the bridge: Pavel Špindler, "Via ferrata Ivano Dibona - panoramio (2)", Wikimedia Commons, CC BY 3.0 (cropped)
