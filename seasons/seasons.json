@@ -96,6 +96,10 @@
       "en": "Monte Antelao in the snow",
       "it": "Monte Antelao innevato"
     },
+    "winter/21-campanile-val-montanaia.jpg": {
+      "en": "Campanile di Val Montanaia in the snow",
+      "it": "Campanile di Val Montanaia innevato"
+    },
     "spring/01-sassolungo-alpe-di-siusi.jpg": {
       "en": "Sassolungo from Alpe di Siusi",
       "it": "Sassolungo dall'Alpe di Siusi"
@@ -134,6 +138,10 @@
     "spring/12-pale-di-san-martino.jpg": {
       "en": "Pale di San Martino, last snow",
       "it": "Pale di San Martino, ultima neve"
+    },
+    "spring/13-campanile-bivacco-perugini.jpg": {
+      "en": "Campanile di Val Montanaia, last snow",
+      "it": "Campanile di Val Montanaia, ultima neve"
     },
     "summer/01-passo-gardena.jpg": {
       "en": "Sassolungo from Passo Gardena",
@@ -256,6 +264,10 @@
       "en": "Fanes group",
       "it": "Gruppo di Fanes"
     },
-    "autumn/20-cinque-torri.jpg": "Cinque Torri"
+    "autumn/20-cinque-torri.jpg": "Cinque Torri",
+    "autumn/21-val-montanaia.jpg": {
+      "en": "Val Montanaia from above",
+      "it": "Val Montanaia dall'alto"
+    }
   }
 }

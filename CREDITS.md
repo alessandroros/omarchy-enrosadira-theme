@@ -22,6 +22,7 @@
 - `18-sciliar.jpg`, Sciliar in the snow: Pix Tresa, https://unsplash.com/photos/li86fQvnP0M
 - `19-latemar.jpg`, Latemar from Lago di Carezza: Michel Catalisano, https://unsplash.com/photos/2txBB2YeGnc
 - `20-antelao.jpg`, Monte Antelao in the snow: Elisha L, https://unsplash.com/photos/XyrWOXvvnuc
+- `21-campanile-val-montanaia.jpg`, Campanile di Val Montanaia in the snow: BiriS ud, "Campanile di Val Montanaia innevato", Wikimedia Commons, CC BY-SA 4.0 (cropped)
 
 ## Spring
 
@@ -37,6 +38,7 @@
 - `10-cadini-neve-nei-canaloni.jpg`, Cadini di Misurina, last snow: Julien Riedel, https://unsplash.com/photos/M2uHhqMiyQo
 - `11-lago-di-braies.jpg`, Lago di Braies: Samuele Errico Piccarini, https://unsplash.com/photos/JEBqFu2AOOA
 - `12-pale-di-san-martino.jpg`, Pale di San Martino, last snow: sara nudaveritas, https://unsplash.com/photos/BL4j8StI-Ns
+- `13-campanile-bivacco-perugini.jpg`, Campanile di Val Montanaia, last snow: Momochi86, "Campanile di Val Montanaia", Wikimedia Commons, CC BY-SA 4.0 (cropped)
 
 ## Summer
 
@@ -84,6 +86,7 @@
 - `18-ra-gusela-tramonto.jpg`, Ra Gusela at sunset: Sarmat Batagov, https://unsplash.com/photos/-v3uBhw5J78
 - `19-fanes.jpg`, Fanes group: Tobias Rademacher, https://unsplash.com/photos/GMfwnvmICDg
 - `20-cinque-torri.jpg`, Cinque Torri: Micael Rodrigues, https://unsplash.com/photos/GVtBxDSjNOQ
+- `21-val-montanaia.jpg`, Val Montanaia from above: Scosse, "Val Montanaia", Wikimedia Commons, CC BY-SA 4.0 (cropped)
 
 Photos from Unsplash are under the [Unsplash License](https://unsplash.com/license). Photos marked
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) or
