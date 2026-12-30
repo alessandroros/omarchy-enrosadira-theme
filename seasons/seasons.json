@@ -24,39 +24,111 @@
   "titles": {
     "winter/01-tre-cime.jpg": "Tre Cime di Lavaredo",
     "winter/02-pale-val-venegia.jpg": "Pale di San Martino, Val Venegia",
-    "winter/03-brenta-torri.jpg": "Brenta, le torri",
-    "winter/04-passo-giau.jpg": "Passo Giau",
-    "winter/05-brenta-raggio.jpg": "Brenta, il raggio",
-    "winter/06-odle-malga-zannes.jpg": "Odle dalla Malga Zannes",
-    "winter/07-pelmo.jpg": "Pelmo",
-    "winter/08-passo-gardena.jpg": "Passo Gardena al tramonto",
-    "winter/09-torri-val-di-fassa.jpg": "Torri in Val di Fassa",
-    "spring/01-sassolungo-alpe-di-siusi.jpg": "Sassolungo dall'Alpe di Siusi",
-    "spring/02-pelmo-al-pascolo.jpg": "Pelmo al pascolo",
-    "spring/03-sassolungo-in-fiore.jpg": "Sassolungo in fiore",
-    "spring/04-odle-prato-giallo.jpg": "Odle, prato giallo",
-    "spring/05-passo-gardena-laghetto.jpg": "Passo Gardena, il laghetto",
+    "winter/03-brenta-torri.jpg": {
+      "en": "Dolomiti di Brenta, the towers",
+      "it": "Dolomiti di Brenta, le torri"
+    },
+    "winter/04-passo-giau.jpg": {
+      "en": "Ra Gusela from Passo Giau",
+      "it": "Ra Gusela dal Passo Giau"
+    },
+    "winter/05-brenta-raggio.jpg": {
+      "en": "Dolomiti di Brenta, ray of light",
+      "it": "Dolomiti di Brenta, il raggio"
+    },
+    "winter/06-odle-malga-zannes.jpg": {
+      "en": "Odle from Malga Zannes",
+      "it": "Odle dalla Malga Zannes"
+    },
+    "winter/07-pelmo.jpg": {
+      "en": "Monte Pelmo from Alleghe",
+      "it": "Monte Pelmo da Alleghe"
+    },
+    "winter/08-passo-gardena.jpg": {
+      "en": "Sassolungo from Passo Gardena",
+      "it": "Sassolungo dal Passo Gardena"
+    },
+    "winter/09-torri-val-di-fassa.jpg": {
+      "en": "Sassolungo from Val di Fassa",
+      "it": "Sassolungo dalla Val di Fassa"
+    },
+    "spring/01-sassolungo-alpe-di-siusi.jpg": {
+      "en": "Sassolungo from Alpe di Siusi",
+      "it": "Sassolungo dall'Alpe di Siusi"
+    },
+    "spring/02-pelmo-al-pascolo.jpg": {
+      "en": "Monte Pelmo, grazing cows",
+      "it": "Monte Pelmo, mucche al pascolo"
+    },
+    "spring/03-sassolungo-in-fiore.jpg": "Sassolungo, Alpe di Siusi",
+    "spring/04-odle-prato-giallo.jpg": {
+      "en": "Odle, meadows in bloom",
+      "it": "Odle, prati in fiore"
+    },
+    "spring/05-passo-gardena-laghetto.jpg": {
+      "en": "Small lake at Passo Gardena",
+      "it": "Laghetto al Passo Gardena"
+    },
     "spring/06-lago-di-dobbiaco.jpg": "Lago di Dobbiaco",
-    "spring/07-odle-val-di-funes.jpg": "Odle, Val di Funes",
-    "spring/08-passo-giau-rododendri.jpg": "Passo Giau, rododendri",
-    "spring/09-san-giovanni-in-ranui.jpg": "San Giovanni in Ranui",
-    "spring/10-cadini-neve-nei-canaloni.jpg": "Cadini, neve nei canaloni",
-    "summer/01-passo-gardena.jpg": "Passo Gardena",
-    "summer/02-marmolada-parete-sud.jpg": "Marmolada, parete sud",
-    "summer/03-cadini-di-misurina-alba.jpg": "Cadini di Misurina all'alba",
+    "spring/07-odle-val-di-funes.jpg": {
+      "en": "Odle from Val di Funes",
+      "it": "Odle dalla Val di Funes"
+    },
+    "spring/08-passo-giau-rododendri.jpg": {
+      "en": "Ra Gusela, Passo Giau in bloom",
+      "it": "Ra Gusela, Passo Giau in fiore"
+    },
+    "spring/09-san-giovanni-in-ranui.jpg": {
+      "en": "San Giovanni in Ranui and Odle",
+      "it": "San Giovanni in Ranui e Odle"
+    },
+    "spring/10-cadini-neve-nei-canaloni.jpg": {
+      "en": "Cadini di Misurina, last snow",
+      "it": "Cadini di Misurina, ultima neve"
+    },
+    "summer/01-passo-gardena.jpg": {
+      "en": "Sassolungo from Passo Gardena",
+      "it": "Sassolungo dal Passo Gardena"
+    },
+    "summer/02-marmolada-parete-sud.jpg": {
+      "en": "Marmolada, south face",
+      "it": "Marmolada, parete sud"
+    },
+    "summer/03-cadini-di-misurina-alba.jpg": {
+      "en": "Cadini di Misurina at sunrise",
+      "it": "Cadini di Misurina all'alba"
+    },
     "summer/04-cima-ombretta-orientale.jpg": "Cima Ombretta Orientale",
-    "summer/05-antelao.jpg": "Antelao",
-    "summer/06-tre-cime.jpg": "Tre Cime",
-    "summer/07-catinaccio.jpg": "Catinaccio",
-    "summer/08-passo-giau.jpg": "Passo Giau",
-    "summer/09-valle-ombretta.jpg": "Valle Ombretta",
-    "autumn/01-pelmo.jpg": "Pelmo",
-    "autumn/02-marmolada.jpg": "Marmolada",
+    "summer/05-antelao.jpg": "Monte Antelao",
+    "summer/06-tre-cime.jpg": "Tre Cime di Lavaredo",
+    "summer/07-catinaccio.jpg": "Catinaccio, Croda di Re Laurino",
+    "summer/08-passo-giau.jpg": {
+      "en": "Ra Gusela from Passo Giau",
+      "it": "Ra Gusela dal Passo Giau"
+    },
+    "summer/09-valle-ombretta.jpg": {
+      "en": "Marmolada from Valle Ombretta",
+      "it": "Marmolada dalla Valle Ombretta"
+    },
+    "autumn/01-pelmo.jpg": "Monte Pelmo",
+    "autumn/02-marmolada.jpg": {
+      "en": "Marmolada, north side",
+      "it": "Marmolada, versante nord"
+    },
     "autumn/03-tofana-di-rozes.jpg": "Tofana di Rozes",
-    "autumn/04-tre-cime-lago-antorno.jpg": "Tre Cime dal Lago d'Antorno",
-    "autumn/05-civetta.jpg": "Civetta",
-    "autumn/06-marmarole.jpg": "Marmarole",
-    "autumn/07-sorapis.jpg": "Sorapis",
-    "autumn/08-torri-del-vajolet.jpg": "Torri del Vajolet"
+    "autumn/04-tre-cime-lago-antorno.jpg": {
+      "en": "Tre Cime from Lago d'Antorno",
+      "it": "Tre Cime dal Lago d'Antorno"
+    },
+    "autumn/05-civetta.jpg": "Monte Civetta",
+    "autumn/06-marmarole.jpg": {
+      "en": "Marmarole and Antelao",
+      "it": "Marmarole e Antelao"
+    },
+    "autumn/07-sorapis.jpg": {
+      "en": "Sorapis group",
+      "it": "Gruppo del Sorapis"
+    },
+    "autumn/08-torri-del-vajolet.jpg": "Catinaccio, Torri del Vajolet"
   }
 }
