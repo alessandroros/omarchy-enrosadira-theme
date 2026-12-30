@@ -16,7 +16,7 @@ It comes with four wallpapers, one for each season.
 ## The mountains follow the year
 
 With the [Seasons plugin](https://github.com/alessandroros/omarchy-seasons-plugin) the theme uses all
-36 photos: snow in winter, meadows in spring, bare rock in summer, golden larches in autumn, and a
+41 photos: snow in winter, meadows in spring, bare rock in summer, golden larches in autumn, and a
 different mountain every morning.
 
 ```bash

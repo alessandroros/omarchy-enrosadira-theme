@@ -52,6 +52,14 @@
       "en": "Sassolungo from Val di Fassa",
       "it": "Sassolungo dalla Val di Fassa"
     },
+    "winter/10-bosco-innevato.jpg": {
+      "en": "Snowy forest",
+      "it": "Bosco innevato"
+    },
+    "winter/11-tre-cime-rifugio-locatelli.jpg": {
+      "en": "Tre Cime and Rifugio Locatelli",
+      "it": "Tre Cime e Rifugio Locatelli"
+    },
     "spring/01-sassolungo-alpe-di-siusi.jpg": {
       "en": "Sassolungo from Alpe di Siusi",
       "it": "Sassolungo dall'Alpe di Siusi"
@@ -129,6 +137,18 @@
       "en": "Sorapis group",
       "it": "Gruppo del Sorapis"
     },
-    "autumn/08-torri-del-vajolet.jpg": "Catinaccio, Torri del Vajolet"
+    "autumn/08-torri-del-vajolet.jpg": "Catinaccio, Torri del Vajolet",
+    "autumn/09-larici-dorati.jpg": {
+      "en": "Golden larches",
+      "it": "Larici dorati"
+    },
+    "autumn/10-san-giovanni-in-ranui.jpg": {
+      "en": "San Giovanni in Ranui, first snow",
+      "it": "San Giovanni in Ranui, prima neve"
+    },
+    "autumn/11-valle-dei-larici.jpg": {
+      "en": "Valley of larches",
+      "it": "Valle dei larici"
+    }
   }
 }
