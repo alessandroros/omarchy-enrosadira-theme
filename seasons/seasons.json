@@ -68,6 +68,34 @@
       "en": "Lago di Braies in the snow",
       "it": "Lago di Braies innevato"
     },
+    "winter/14-civetta-crepuscolo.jpg": {
+      "en": "Monte Civetta at dusk",
+      "it": "Monte Civetta al crepuscolo"
+    },
+    "winter/15-sella-sopra-le-nuvole.jpg": {
+      "en": "Sella group above the clouds",
+      "it": "Gruppo del Sella sopra le nuvole"
+    },
+    "winter/16-catinaccio.jpg": {
+      "en": "Catinaccio in the snow",
+      "it": "Catinaccio innevato"
+    },
+    "winter/17-cinque-torri.jpg": {
+      "en": "Cinque Torri in the snow",
+      "it": "Cinque Torri innevate"
+    },
+    "winter/18-sciliar.jpg": {
+      "en": "Sciliar in the snow",
+      "it": "Sciliar innevato"
+    },
+    "winter/19-latemar.jpg": {
+      "en": "Latemar from Lago di Carezza",
+      "it": "Latemar dal Lago di Carezza"
+    },
+    "winter/20-antelao.jpg": {
+      "en": "Monte Antelao in the snow",
+      "it": "Monte Antelao innevato"
+    },
     "spring/01-sassolungo-alpe-di-siusi.jpg": {
       "en": "Sassolungo from Alpe di Siusi",
       "it": "Sassolungo dall'Alpe di Siusi"
@@ -103,6 +131,10 @@
       "it": "Cadini di Misurina, ultima neve"
     },
     "spring/11-lago-di-braies.jpg": "Lago di Braies",
+    "spring/12-pale-di-san-martino.jpg": {
+      "en": "Pale di San Martino, last snow",
+      "it": "Pale di San Martino, ultima neve"
+    },
     "summer/01-passo-gardena.jpg": {
       "en": "Sassolungo from Passo Gardena",
       "it": "Sassolungo dal Passo Gardena"
@@ -139,6 +171,30 @@
       "en": "Via ferrata Ivano Dibona, the bridge",
       "it": "Ferrata Ivano Dibona, il ponte"
     },
+    "summer/14-brenta-crozzon-alba.jpg": {
+      "en": "Cima Tosa and Crozzon di Brenta at dawn",
+      "it": "Cima Tosa e Crozzon di Brenta all'alba"
+    },
+    "summer/15-pale-tra-le-nuvole.jpg": {
+      "en": "Pale di San Martino in the clouds",
+      "it": "Pale di San Martino tra le nuvole"
+    },
+    "summer/16-latemar-lago-di-carezza.jpg": {
+      "en": "Latemar and Lago di Carezza",
+      "it": "Latemar e Lago di Carezza"
+    },
+    "summer/17-lago-di-sorapis.jpg": "Lago di Sorapis",
+    "summer/18-pelmo.jpg": "Monte Pelmo",
+    "summer/19-odle-seceda.jpg": {
+      "en": "Odle from Seceda",
+      "it": "Odle dal Seceda"
+    },
+    "summer/20-sciliar.jpg": "Sciliar",
+    "summer/21-sass-pordoi.jpg": {
+      "en": "Sella group, Sass Pordoi",
+      "it": "Gruppo del Sella, Sass Pordoi"
+    },
+    "summer/22-campanile-val-montanaia.jpg": "Campanile di Val Montanaia",
     "autumn/01-pelmo.jpg": "Monte Pelmo",
     "autumn/02-marmolada.jpg": {
       "en": "Marmolada, north side",
@@ -179,6 +235,27 @@
     "autumn/14-cristallo-alba.jpg": {
       "en": "Monte Cristallo at dawn",
       "it": "Monte Cristallo all'alba"
-    }
+    },
+    "autumn/15-brenta-lago-nambino.jpg": {
+      "en": "Dolomiti di Brenta from Lago di Nambino",
+      "it": "Dolomiti di Brenta dal Lago di Nambino"
+    },
+    "autumn/16-sass-pordoi-tramonto.jpg": {
+      "en": "Sass Pordoi at sunset",
+      "it": "Sass Pordoi al tramonto"
+    },
+    "autumn/17-sciliar-luce-calda.jpg": {
+      "en": "Sciliar, warm light",
+      "it": "Sciliar, luce calda"
+    },
+    "autumn/18-ra-gusela-tramonto.jpg": {
+      "en": "Ra Gusela at sunset",
+      "it": "Ra Gusela al tramonto"
+    },
+    "autumn/19-fanes.jpg": {
+      "en": "Fanes group",
+      "it": "Gruppo di Fanes"
+    },
+    "autumn/20-cinque-torri.jpg": "Cinque Torri"
   }
 }

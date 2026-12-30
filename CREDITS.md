@@ -15,6 +15,13 @@
 - `11-tre-cime-rifugio-locatelli.jpg`, Tre Cime and Rifugio Locatelli: Daniel Seßler, https://unsplash.com/photos/IMXhx6qhvf0
 - `12-baita-segantini.jpg`, Baita Segantini and the Pale: Cristina Gottardi, https://unsplash.com/photos/hrmV3dVTv5Q
 - `13-lago-di-braies-neve.jpg`, Lago di Braies in the snow: Maksym Ivashchenko, https://unsplash.com/photos/roKIwcialYo
+- `14-civetta-crepuscolo.jpg`, Monte Civetta at dusk: Francesco Vantini, https://unsplash.com/photos/MKNG-qJdvF0
+- `15-sella-sopra-le-nuvole.jpg`, Sella group above the clouds: Denisa Vidrean, https://unsplash.com/photos/gVPghduV2Gk
+- `16-catinaccio.jpg`, Catinaccio in the snow: Arno Senoner, https://unsplash.com/photos/joMsrUVvS9E
+- `17-cinque-torri.jpg`, Cinque Torri in the snow: Dario Morandotti, https://unsplash.com/photos/VFmyG-1tqQ8
+- `18-sciliar.jpg`, Sciliar in the snow: Pix Tresa, https://unsplash.com/photos/li86fQvnP0M
+- `19-latemar.jpg`, Latemar from Lago di Carezza: Michel Catalisano, https://unsplash.com/photos/2txBB2YeGnc
+- `20-antelao.jpg`, Monte Antelao in the snow: Elisha L, https://unsplash.com/photos/XyrWOXvvnuc
 
 ## Spring
 
@@ -29,6 +36,7 @@
 - `09-san-giovanni-in-ranui.jpg`, San Giovanni in Ranui and Odle: Robert Hrovat, https://unsplash.com/photos/mQ2Qe-cNGwk
 - `10-cadini-neve-nei-canaloni.jpg`, Cadini di Misurina, last snow: Julien Riedel, https://unsplash.com/photos/M2uHhqMiyQo
 - `11-lago-di-braies.jpg`, Lago di Braies: Samuele Errico Piccarini, https://unsplash.com/photos/JEBqFu2AOOA
+- `12-pale-di-san-martino.jpg`, Pale di San Martino, last snow: sara nudaveritas, https://unsplash.com/photos/BL4j8StI-Ns
 
 ## Summer
 
@@ -44,6 +52,15 @@
 - `11-tofane-travenanzes.jpg`, Tofane and Val Travenanzes: Mauro Cattelani, https://unsplash.com/photos/w4pvU0axxcE
 - `12-cinque-torri-tofana.jpg`, Cinque Torri and Tofana di Rozes: Mattew Gave, https://unsplash.com/photos/Th3NVUznWOw
 - `13-ponte-ferrata-dibona.jpg`, Via ferrata Ivano Dibona, the bridge: Pavel Špindler, "Via ferrata Ivano Dibona - panoramio (2)", Wikimedia Commons, CC BY 3.0 (cropped)
+- `14-brenta-crozzon-alba.jpg`, Cima Tosa and Crozzon di Brenta at dawn: massimiliano corradini, https://unsplash.com/photos/Nylf-HeGX2w
+- `15-pale-tra-le-nuvole.jpg`, Pale di San Martino in the clouds: matpaga, https://unsplash.com/photos/wQDLMORhEMc
+- `16-latemar-lago-di-carezza.jpg`, Latemar and Lago di Carezza: Alexandra Pretschner, https://unsplash.com/photos/yQrpX6B1Qds
+- `17-lago-di-sorapis.jpg`, Lago di Sorapis: Nicola Pavan, https://unsplash.com/photos/NCP4Gg18VuY
+- `18-pelmo.jpg`, Monte Pelmo: Maciej Marko, https://unsplash.com/photos/VIhEpdvkgHc
+- `19-odle-seceda.jpg`, Odle from Seceda: Justin Luebke, https://unsplash.com/photos/nMdaUdsswl4
+- `20-sciliar.jpg`, Sciliar: Bence Balla-Schottner, https://unsplash.com/photos/LyRWKlyV7Ms
+- `21-sass-pordoi.jpg`, Sella group, Sass Pordoi: Claudio Carrozzo, https://unsplash.com/photos/11DO6CkrXYQ
+- `22-campanile-val-montanaia.jpg`, Campanile di Val Montanaia: Stefano Zocca, https://unsplash.com/photos/vafJ85AXd-w
 
 ## Autumn
 
@@ -61,6 +78,12 @@
 - `12-sassolungo-baite-alpe-di-siusi.jpg`, Sassolungo, huts on Alpe di Siusi: Joao Branco, https://unsplash.com/photos/6ZRShclcvUM
 - `13-santa-maddalena-val-di-funes.jpg`, Santa Maddalena, Val di Funes: QQ Z, https://unsplash.com/photos/rswArjgSmYI
 - `14-cristallo-alba.jpg`, Monte Cristallo at dawn: Hendrik Kespohl, https://unsplash.com/photos/1YQDhLtB9yU
+- `15-brenta-lago-nambino.jpg`, Dolomiti di Brenta from Lago di Nambino: Mattia Marinangeli, https://unsplash.com/photos/IRdnSTH9Mp8
+- `16-sass-pordoi-tramonto.jpg`, Sass Pordoi at sunset: Luca Caronti, https://unsplash.com/photos/SXBfV_1zgps
+- `17-sciliar-luce-calda.jpg`, Sciliar, warm light: Bernd Kieweg, https://unsplash.com/photos/BV5Np9-f6wY
+- `18-ra-gusela-tramonto.jpg`, Ra Gusela at sunset: Sarmat Batagov, https://unsplash.com/photos/-v3uBhw5J78
+- `19-fanes.jpg`, Fanes group: Tobias Rademacher, https://unsplash.com/photos/GMfwnvmICDg
+- `20-cinque-torri.jpg`, Cinque Torri: Micael Rodrigues, https://unsplash.com/photos/GVtBxDSjNOQ
 
 Photos from Unsplash are under the [Unsplash License](https://unsplash.com/license). Photos marked
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) or
